@@ -21,5 +21,5 @@ uppercase/
             uc_win32_7_2.exe
 ```
 
-Then go to the 'Add app version' web page and
-select this zip file.
+Then go to the 'Add app version' web page,
+select this zip file, and click OK.
